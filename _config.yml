@@ -12,6 +12,10 @@ plugins:
 
 exclude:
   - CLAUDE.md
+  - vendor/
+  - .bundle/
+  - Gemfile
+  - Gemfile.lock
 socials:
   - icon: github icon
     link: "https://github.com/Freyert"
