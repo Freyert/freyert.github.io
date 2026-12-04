@@ -1,6 +1,6 @@
 // Interactive charts for 2026-12-04-predictive-autoscaling.
 // Data comes from data.json, written by blog_figures.py (same model and seed as the post).
-import * as Plot from "https://cdn.jsdelivr.net/npm/@observablehq/plot@0.6/+esm";
+import * as Plot from "https://cdn.jsdelivr.net/npm/@observablehq/plot@0.6.19/+esm";
 
 // One job per color, the same in every chart (gray context + one accent, per
 // Datawrapper/FT practice; accent and warning colors from the Okabe-Ito palette):
